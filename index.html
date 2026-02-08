@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Chocolate Day 🍫</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Initial Popup -->
+<div class="popup show" id="popup1">
+  <h1>🌸 Happy Chocolate Day, Sakshi! 🌸</h1>
+  <p>I made something special for you 🥰🍫</p>
+  <button onclick="startChocolate()">Show</button>
+</div>
+
+<!-- Chocolate Lines Proposal -->
+<div class="popup" id="chocoBox">
+  <p id="chocoText"></p>
+  <button onclick="chocoYes()">Yes 🥰</button>
+  <button onclick="chocoNo()">No 😔</button>
+</div>
+
+<!-- Shayari Box -->
+<div class="popup" id="shayariBox">
+  <p id="shayariText"></p>
+  <button onclick="closeShayari()">Aww 💗</button>
+</div>
+
+<!-- Heart Surprise -->
+<div class="popup" id="heartBox">
+  <h2>💖 Happy Chocolate Day, Sakshi 🍫💗</h2>
+  <h2>💖 You’re the sweetest part of my life 🍫💗</h2>
+  <p>Can’t wait to give you chocolates in person 🥺💗</p>
+  
+  <!-- Cartoon Image -->
+  <img id="chocoCartoon" 
+     src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgs-46IspR0ZZ_rLK49II2IwF2YEka0GteJw&s" 
+     alt="Cartoon giving chocolate" 
+     style="display:none; width:200px; margin-top:15px;">
+
+  <input type="text" id="replyMsg" placeholder="Send me a reply 💌">
+  <button onclick="sendWhatsApp()">Reply via WhatsApp 💌</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
